@@ -1,6 +1,6 @@
 # 👋 Hi there! I'm Jakub Buszyński
 
- I'm a Computer Science student at the Wrocław University of Science and Technology (2nd year).  
+ I'm a Computer Science student at the Wrocław University of Science and Technology (3nd year).  
  I'm a member of the **Solvro Scientific Circle**, where I focus on Machine Learning and AI projects.
 
 ---
